@@ -1,0 +1,7 @@
+@BookStoreApi_HostAddress = http://localhost:5136
+
+DELETE {{BookStoreApi_HostAddress}}/books/6
+x-user-role: admin
+Accept: application/json
+
+###
